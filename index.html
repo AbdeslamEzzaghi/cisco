@@ -10,6 +10,55 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <script>
+        window.currentLang = localStorage.getItem('cisco_simulator_lang') || 'es';
+
+        // Intercept network requests made by Ruffle and the browser for simulator XMLs
+        (function() {
+            function rewriteXmlUrl(rawUrl) {
+                if (!rawUrl) return rawUrl;
+                const urlStr = String(rawUrl);
+                if (/essentials(?:_[a-z]{2})?\.xml/i.test(urlStr)) {
+                    const lang = window.currentLang || 'es';
+                    const cacheBuster = Date.now();
+                    return urlStr.replace(/essentials(?:_[a-z]{2})?\.xml(?:\?[^#]*)?/i, `essentials_${lang}.xml?lang=${lang}&_t=${cacheBuster}`);
+                }
+                return rawUrl;
+            }
+
+            const originalFetch = window.fetch;
+            window.fetch = function(resource, init) {
+                const lang = window.currentLang || 'es';
+                let customInit = init ? { ...init } : {};
+                if (!customInit.headers) {
+                    customInit.headers = { 'X-Lang': lang };
+                } else if (customInit.headers instanceof Headers) {
+                    try { customInit.headers.set('X-Lang', lang); } catch(e) {}
+                } else if (typeof customInit.headers === 'object') {
+                    customInit.headers['X-Lang'] = lang;
+                }
+
+                if (typeof resource === 'string') {
+                    resource = rewriteXmlUrl(resource);
+                } else if (resource && typeof resource === 'object' && resource.url) {
+                    const newUrl = rewriteXmlUrl(resource.url);
+                    if (newUrl !== resource.url) {
+                        try {
+                            resource = new Request(newUrl, resource);
+                        } catch(e) {
+                            resource = newUrl;
+                        }
+                    }
+                }
+                return originalFetch.call(this, resource, customInit);
+            };
+
+            const originalOpen = XMLHttpRequest.prototype.open;
+            XMLHttpRequest.prototype.open = function(method, url, ...args) {
+                url = rewriteXmlUrl(url);
+                return originalOpen.call(this, method, url, ...args);
+            };
+        })();
+
         window.RufflePlayer = window.RufflePlayer || {};
         window.RufflePlayer.config = {
             autoplay: "on",
@@ -94,11 +143,51 @@
             background: radial-gradient(ellipse at center, transparent 38%, rgba(0,0,0,.55) 100%);
         }
 
+        /* ---------- Selector de Idioma ---------- */
+        .lang-switcher{
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-subtle);
+            border-radius: 9999px;
+            padding: 3px;
+            gap: 2px;
+            backdrop-filter: blur(10px);
+            z-index: 10;
+        }
+        .lang-btn{
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            font-weight: 600;
+            padding: 6px 13px;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .lang-btn:hover{
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .lang-btn.active{
+            background: linear-gradient(135deg, rgba(94,230,255,0.22), rgba(124,92,255,0.22));
+            color: #ffffff;
+            border: 1px solid rgba(94,230,255,0.45);
+            box-shadow: 0 0 14px rgba(94,230,255,0.25);
+        }
+
         /* ---------- Menú principal ---------- */
         #menu-pantalla{
             position: relative; z-index: 2;
-            display: flex; flex-direction: column; align-items: center; gap: 30px;
-            padding: 40px 24px; text-align: center;
+            display: flex; flex-direction: column; align-items: center; gap: 26px;
+            padding: 30px 24px; text-align: center;
             transition: opacity .35s ease;
         }
         #menu-pantalla.fade-out{ opacity: 0; }
@@ -107,10 +196,11 @@
             opacity: 0; transform: translateY(16px);
             animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards;
         }
-        .eyebrow{ animation-delay: .05s; }
-        h1{ animation-delay: .15s; }
-        .subtitle{ animation-delay: .25s; }
-        .botones-container{ animation-delay: .35s; }
+        .lang-nav-container{ animation-delay: .02s; }
+        .eyebrow{ animation-delay: .06s; }
+        h1{ animation-delay: .14s; }
+        .subtitle{ animation-delay: .22s; }
+        .botones-container{ animation-delay: .32s; }
         @keyframes rise{ to{ opacity: 1; transform: translateY(0); } }
 
         .eyebrow{
@@ -127,7 +217,7 @@
             -webkit-background-clip: text; background-clip: text; color: transparent;
         }
         .subtitle{
-            font-size: 1.02rem; color: var(--text-muted); margin: 0; max-width: 480px;
+            font-size: 1.02rem; color: var(--text-muted); margin: 0; max-width: 520px;
         }
 
         .botones-container{ display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
@@ -207,13 +297,22 @@
             width: 971px; max-width: 100%;
             display: flex; align-items: center; justify-content: space-between;
             padding: 0 4px; margin-bottom: 14px;
+            gap: 12px;
+        }
+
+        .topbar-left{
+            display: flex; align-items: center; gap: 14px;
+        }
+
+        .topbar-right{
+            display: flex; align-items: center; gap: 14px;
         }
 
         .btn-back{
             display: inline-flex; align-items: center; gap: 8px;
             background: rgba(255,255,255,.04); border: 1px solid var(--border-subtle);
             color: var(--text-primary); font-family: 'Inter', sans-serif; font-weight: 500;
-            font-size: .9rem; padding: 10px 18px; border-radius: 10px; cursor: pointer;
+            font-size: .9rem; padding: 9px 16px; border-radius: 10px; cursor: pointer;
             transition: all .25s;
         }
         .btn-back:hover{
@@ -226,6 +325,10 @@
             display: inline-flex; align-items: center; gap: 8px;
             font-family: 'JetBrains Mono', monospace; font-size: .7rem;
             letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted);
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-subtle);
+            padding: 6px 12px;
+            border-radius: 9999px;
         }
         .status-dot{
             width: 7px; height: 7px; border-radius: 50%; background: var(--accent-pc);
@@ -296,9 +399,17 @@
     <div class="vignette" aria-hidden="true"></div>
 
     <div id="menu-pantalla">
-        <span class="eyebrow">Ensamblaje · Tecnología 3D</span>
-        <h1>Simuladores Interactivos de <span class="accent-text">Ensamblaje</span> 3D</h1>
-        <p class="subtitle">Aprende a montar tu equipo paso a paso, pieza por pieza.</p>
+        <div class="lang-nav-container">
+            <div class="lang-switcher" role="group" aria-label="Language selector">
+                <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+                <button class="lang-btn active" data-lang="es" onclick="setLanguage('es')">ES</button>
+            </div>
+        </div>
+
+        <span class="eyebrow" data-i18n="eyebrow">Ensamblaje · Tecnología 3D</span>
+        <h1 data-i18n="mainTitle" data-i18n-html="true">Simuladores Interactivos de <span class="accent-text">Ensamblaje</span> 3D</h1>
+        <p class="subtitle" data-i18n="subtitle">Aprende a montar tu equipo paso a paso, pieza por pieza.</p>
 
         <div class="botones-container">
             <button class="card card--pc" onclick="abrirSimulador('PC')">
@@ -312,9 +423,9 @@
                         <line x1="44" y1="28" x2="44" y2="34"/>
                         <line x1="38" y1="34" x2="50" y2="34"/>
                     </svg>
-                    <h3>PC de Escritorio</h3>
-                    <p>Ensambla la torre, la placa base y cada componente interno.</p>
-                    <span class="card-arrow">Entrar al simulador
+                    <h3 data-i18n="pcTitle">PC de Escritorio</h3>
+                    <p data-i18n="pcDesc">Ensambla la torre, la placa base y cada componente interno.</p>
+                    <span class="card-arrow"><span data-i18n="pcEnter">Entrar al simulador</span>
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </span>
                 </span>
@@ -329,9 +440,9 @@
                         <line x1="14" y1="36" x2="14" y2="42"/>
                         <line x1="50" y1="36" x2="50" y2="42"/>
                     </svg>
-                    <h3>Laptop</h3>
-                    <p>Monta cada capa interna de un equipo portátil.</p>
-                    <span class="card-arrow">Entrar al simulador
+                    <h3 data-i18n="laptopTitle">Laptop</h3>
+                    <p data-i18n="laptopDesc">Monta cada capa interna de un equipo portátil.</p>
+                    <span class="card-arrow"><span data-i18n="laptopEnter">Entrar al simulador</span>
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </span>
                 </span>
@@ -341,16 +452,16 @@
         <div class="descargas">
             <span class="descargas-note">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-                ¿Mejor experiencia? Descarga la versión local (sin navegador)
+                <span data-i18n="downloadNote">¿Mejor experiencia? Descarga la versión local (sin navegador)</span>
             </span>
             <div class="descargas-row">
                 <a class="btn-download btn-download--pc" href="descargas/Simulador-PC-3D.exe" download="Simulador ensamblaje de PC 3D.exe">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-pc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-                    <span>Versión local · PC<br><span class="dl-sub">Windows .exe · 66 MB</span></span>
+                    <span><span data-i18n="downloadPC">Versión local · PC</span><br><span class="dl-sub">Windows .exe · 66 MB</span></span>
                 </a>
                 <a class="btn-download btn-download--laptop" href="descargas/Simulador-Laptop-3D.exe" download="Simulador ensamblaje de Laptop 3D.exe">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-laptop)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-                    <span>Versión local · Laptop<br><span class="dl-sub">Windows .exe · 44 MB</span></span>
+                    <span><span data-i18n="downloadLaptop">Versión local · Laptop</span><br><span class="dl-sub">Windows .exe · 44 MB</span></span>
                 </a>
             </div>
         </div>
@@ -358,11 +469,21 @@
 
     <div id="simulador-pantalla">
         <div class="device-topbar">
-            <button class="btn-back" onclick="volverAlMenu()">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-                Volver al Menú
-            </button>
-            <span class="status-pill"><span class="status-dot"></span>Simulación activa</span>
+            <div class="topbar-left">
+                <button class="btn-back" onclick="volverAlMenu()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+                    <span data-i18n="backToMenu">Volver al Menú</span>
+                </button>
+            </div>
+            
+            <div class="topbar-right">
+                <div class="lang-switcher" role="group" aria-label="Language selector">
+                    <button class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
+                    <button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+                    <button class="lang-btn active" data-lang="es" onclick="setLanguage('es')">ES</button>
+                </div>
+                <span class="status-pill"><span class="status-dot"></span><span data-i18n="simActive">Simulación activa</span></span>
+            </div>
         </div>
         <div class="device-frame">
             <div id="container"></div>
@@ -370,7 +491,136 @@
     </div>
 
     <script>
+        const i18n = {
+            es: {
+                pageTitle: "Simuladores de Ensamblaje 3D",
+                eyebrow: "Ensamblaje · Tecnología 3D",
+                mainTitle: 'Simuladores Interactivos de <span class="accent-text">Ensamblaje</span> 3D',
+                subtitle: "Aprende a montar tu equipo paso a paso, pieza por pieza.",
+                pcTitle: "PC de Escritorio",
+                pcDesc: "Ensambla la torre, la placa base y cada componente interno.",
+                pcEnter: "Entrar al simulador",
+                laptopTitle: "Laptop",
+                laptopDesc: "Monta cada capa interna de un equipo portátil.",
+                laptopEnter: "Entrar al simulador",
+                downloadNote: "¿Mejor experiencia? Descarga la versión local (sin navegador)",
+                downloadPC: "Versión local · PC",
+                downloadLaptop: "Versión local · Laptop",
+                backToMenu: "Volver al Menú",
+                simActive: "Simulación activa"
+            },
+            en: {
+                pageTitle: "3D Assembly Simulators",
+                eyebrow: "Assembly · 3D Technology",
+                mainTitle: 'Interactive 3D <span class="accent-text">Assembly</span> Simulators',
+                subtitle: "Learn how to assemble your computer step by step, piece by piece.",
+                pcTitle: "Desktop PC",
+                pcDesc: "Assemble the tower, motherboard, and every internal component.",
+                pcEnter: "Enter simulator",
+                laptopTitle: "Laptop",
+                laptopDesc: "Assemble each internal layer of a laptop computer.",
+                laptopEnter: "Enter simulator",
+                downloadNote: "Looking for offline use? Download the local version",
+                downloadPC: "Local version · PC",
+                downloadLaptop: "Local version · Laptop",
+                backToMenu: "Back to Menu",
+                simActive: "Simulation active"
+            },
+            fr: {
+                pageTitle: "Simulateurs d'Assemblage 3D",
+                eyebrow: "Assemblage · Technologie 3D",
+                mainTitle: 'Simulateurs Interactifs d\'<span class="accent-text">Assemblage</span> 3D',
+                subtitle: "Apprenez à assembler votre ordinateur étape par étape, pièce par pièce.",
+                pcTitle: "PC de Bureau",
+                pcDesc: "Assemblez le boîtier, la carte mère et chaque composant interne.",
+                pcEnter: "Lancer le simulateur",
+                laptopTitle: "PC Portable",
+                laptopDesc: "Montez chaque couche interne d'un ordinateur portable.",
+                laptopEnter: "Lancer le simulateur",
+                downloadNote: "Une meilleure expérience ? Téléchargez la version locale",
+                downloadPC: "Version locale · PC",
+                downloadLaptop: "Version locale · PC Portable",
+                backToMenu: "Retour au Menu",
+                simActive: "Simulation active"
+            }
+        };
+
+        let currentSimulatorType = null;
+        let currentLang = getSavedLanguage();
+
+        function getCookie(name) {
+            const match = document.cookie.match(new RegExp('(^|;\\s*)' + name + '=([^;]*)'));
+            return match ? decodeURIComponent(match[2]) : null;
+        }
+
+        function getSavedLanguage() {
+            const stored = localStorage.getItem('cisco_simulator_lang') || getCookie('lang');
+            if (stored && ['en', 'fr', 'es'].includes(stored)) {
+                return stored;
+            }
+            return 'es';
+        }
+
+        function setLanguage(lang) {
+            if (!['en', 'fr', 'es'].includes(lang)) return;
+            currentLang = lang;
+            window.currentLang = lang;
+            try {
+                localStorage.setItem('cisco_simulator_lang', lang);
+                document.cookie = "lang=" + lang + ";path=/;max-age=31536000;SameSite=Lax";
+                // Inform the backend server of the current language
+                fetch('/api/set-language/' + lang).catch(() => {});
+            } catch(e) {}
+
+            document.documentElement.lang = lang;
+
+            // Update all language button styles
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+            });
+
+            // Update UI texts
+            const texts = i18n[lang] || i18n.es;
+            document.title = texts.pageTitle;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (texts[key]) {
+                    if (el.getAttribute('data-i18n-html') === 'true') {
+                        el.innerHTML = texts[key];
+                    } else {
+                        el.textContent = texts[key];
+                    }
+                }
+            });
+
+            // If a simulator is currently active, reload it cleanly so the SWF loads the new XML language
+            if (currentSimulatorType) {
+                renderSimulatorEmbed(currentSimulatorType);
+            }
+        }
+
+        function renderSimulatorEmbed(tipo) {
+            const container = document.getElementById("container");
+            const t = Date.now();
+            
+            // Clear existing player first to terminate previous audio/WASM loop
+            container.innerHTML = "";
+
+            setTimeout(() => {
+                // Using classic object/embed so Ruffle detects parameters immediately
+                container.innerHTML = `
+                    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="971" height="608">
+                        <param name="movie" value="${tipo}/RootMovie.swf?lesson=1&mode=0&lang=${currentLang}&_t=${t}" />
+                        <param name="quality" value="high" />
+                        <param name="base" value="${tipo}/" />
+                        <embed src="${tipo}/RootMovie.swf?lesson=1&mode=0&lang=${currentLang}&_t=${t}" base="${tipo}/" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="971" height="608"></embed>
+                    </object>
+                `;
+            }, 30);
+        }
+
         function abrirSimulador(tipo) {
+            currentSimulatorType = tipo;
             const menu = document.getElementById('menu-pantalla');
             const sim = document.getElementById('simulador-pantalla');
 
@@ -383,27 +633,16 @@
                 sim.style.opacity = '0';
                 requestAnimationFrame(() => { sim.style.opacity = '1'; });
 
-                // 2. Insertar el <object>/<embed> clásico (igual al original de 2007) y dejar
-                // que Ruffle lo detecte y lo reemplace automáticamente. Este método sí respeta
-                // los FlashVars (?lesson=1&mode=0) a tiempo, a diferencia de la API player.load()
-                // de JavaScript, que en este SWF de AS2 los entrega demasiado tarde.
-                const container = document.getElementById("container");
-                container.innerHTML = `
-                    <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,19,0" width="971" height="608">
-                        <param name="movie" value="${tipo}/RootMovie.swf?lesson=1&mode=0" />
-                        <param name="quality" value="high" />
-                        <param name="base" value="${tipo}/" />
-                        <embed src="${tipo}/RootMovie.swf?lesson=1&mode=0" base="${tipo}/" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" width="971" height="608"></embed>
-                    </object>
-                `;
+                renderSimulatorEmbed(tipo);
             }, 220);
         }
 
         function volverAlMenu() {
+            currentSimulatorType = null;
             const sim = document.getElementById('simulador-pantalla');
             const menu = document.getElementById('menu-pantalla');
 
-            // Transición suave y luego destruir el reproductor (para que la música/narrador se calle)
+            // Transición suave y luego destruir el reproductor (para silenciar audio)
             sim.style.opacity = '0';
             setTimeout(() => {
                 sim.style.display = 'none';
@@ -412,6 +651,13 @@
                 document.getElementById("container").innerHTML = "";
             }, 220);
         }
+
+        // Initialize default language on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage(currentLang);
+        });
+        // Run immediately as well
+        setLanguage(currentLang);
     </script>
 
 </body>

@@ -1,0 +1,326 @@
+<essentials>
+<!--=======================================Intro Text======================================= -->
+<instructions>
+<title>BIENVENUE AU COURS D'ASSEMBLAGE VIRTUEL</title>
+<text><br/>Notre simulateur virtuel vous permet d'apprendre les etapes essentielles pour assembler un ordinateur de bureau, explorer ses composants et tester vos competences. Si c'est votre premiere fois, prenez un instant pour vous familiariser avec les fonctionnalites. Ce guide est toujours accessible en cliquant sur Aide en haut a droite.</text>
+</instructions>
+
+<!--======================================= Accordian Menu ======================================= -->
+<accordian id="  BLOC D'ALIMENTATION" file="mcBOTTOMLAYER">
+	<text><br/>Le bloc d'alimentation fournit la tension necessaire au fonctionnement des circuits electroniques du PC.<br/>Fixez le bloc d'alimentation au boitier.</text>
+	<text2><br/>INSTALLATION DU BLOC D'ALIMENTATION<br/><ul><li>Deplacez le bloc d'alimentation vers le modele 3D</li><li>Alignez les trous de fixation de l'alimentation avec ceux du boitier</li><li>Fixez le bloc d'alimentation au boitier a l'aide des vis adaptees</li></ul></text2>
+</accordian>
+
+<accordian id="  CARTE MERE" file="mcMOTHERBOARD">
+	<text><br/>La carte mere est le circuit imprime principal reliant tous les composants de l'ordinateur.<br/>Sur la carte mere, vous travaillerez avec :<br/> <ul><li>Processeur (CPU)</li><li>Pate thermique</li><li>Dissipateur thermique / Ventilateur CPU</li><li>Modules memoire RAM (2)</li><li>Carte mere</li></ul></text>
+	<text2><br/>INSTALLER LE PROCESSEUR (CPU)<ul><li>Deplacez le processeur vers le modele 3D.</li><li>Faites pivoter le processeur pour aligner le repere 1 avec la broche 1 du socket.</li><li>Alignez les encoches d'orientation du processeur.</li><li>Placez delicatement le processeur dans son socket.</li><li>Rabattez la plaque de fixation et verrouillez le levier de retention.</li><li>Appliquez une petite noisette de pate thermique sur le CPU et etalez-la uniformement. (Remarque : inutile si deja presente sur le dissipateur).</li><li>Alignez les fixations du ventirad avec les trous de la carte mere.</li><li>Posez le ventirad sur le socket en evitant de pincer les cables.</li><li>Verrouillez les fixations du ventirad.</li><li>Branchez le cable du ventilateur sur la carte mere.</li></ul>INSTALLER LA MEMOIRE RAM<ul><li>Deplacez un module de memoire RAM vers le modele 3D.</li><li>Alignez les encoches du module avec le connecteur et appuyez jusqu'au clic des loquets.</li><li>Verifiez que les loquets lateraux sont bien fermes.</li><li>Repetez l'operation pour le second module de RAM.</li></ul>INSTALLER LA CARTE MERE<ul><li>Inserez delicatement la carte mere dans le boitier en alignant les entretoises et trous de vis.</li><li>Fixez la carte mere au boitier avec les vis appropriees.</li></ul><br/><br/></text2>
+</accordian>
+
+<accordian id="  CARTES D'EXTENSION" file="mcEXPANSIONCARDS">
+	<text><br/>Les cartes d'extension s'installent sur la carte mere pour enrichir les fonctionnalites de votre ordinateur.<ul><li>Une carte reseau (NIC) connecte l'ordinateur a un reseau local filaire.</li><li>Une carte reseau Wi-Fi connecte l'ordinateur par ondes radio.</li><li>Une carte graphique (adaptateur video) transmet le signal visuel a l'ecran.</li></ul></text>
+	<text2><br/>INSTALLER LA CARTE RESEAU (NIC)<ul><li>Deplacez la carte reseau vers le modele 3D.</li><li>Alignez la carte avec le connecteur PCIe x1 de la carte mere.</li><li>Appuyez delicatement jusqu'a l'enclenchement complet de la carte.</li><li>Fixez l'equerre metallique au boitier avec sa vis.</li></ul><br/>INSTALLER LA CARTE SANS FIL (WI-FI)<ul><li>Deplacez la carte Wi-Fi vers le modele 3D.</li><li>Alignez-la avec le connecteur PCI de la carte mere.</li><li>Appuyez doucement pour inserer la carte a fond.</li><li>Vissez l'equerre au boitier.</li></ul><br/>INSTALLER LA CARTE GRAPHIQUE<ul><li>Deplacez la carte graphique vers le modele 3D.</li><li>Alignez la carte avec le connecteur PCIe x16 de la carte mere.</li><li>Enfoncez delicatement la carte dans son connecteur.</li><li>Fixez la carte au boitier a l'aide de sa vis.</li></ul><br/><br/></text2>
+</accordian>
+
+<accordian id="  DISQUES INTERNES" file="mcINTERNALDRIVES">
+	<text><br/>Le disque dur (HDD) est un support magnetique assurant le stockage persistant de vos donnees.<br/><br/>Installez le disque dur dans le boitier.</text>
+	<text2><br/>INSTALLER LE DISQUE DUR<ul><li>Deplacez le disque dur vers le boitier.</li><li>Positionnez le disque dur face a la baie 3.5 pouces.</li><li>Inserez le disque dur dans la baie.</li><li>Vissez le disque dur au boitier avec les vis adequates.</li></ul><br/><br/></text2>
+</accordian>
+
+<accordian id="  LECTEURS EXTERNES" file="mcEXTERNALDRIVES">
+	<text><br/>Le lecteur CD-RW / DVD est une unite de stockage optique permettant la lecture et gravure de disques optiques.<br/><br/>Le lecteur de disquettes (FDD) permet la lecture et l'ecriture sur disquettes magnetiques.<br/><br/>Installez le lecteur optique et le lecteur de disquettes.</text>
+	<text2><br/>INSTALLER LE LECTEUR OPTIQUE<ul><li>Deplacez le lecteur optique vers le boitier.</li><li>Alignez-le avec la baie 5.25 pouces.</li><li>Inserez le lecteur dans la baie.</li><li>Fixez le lecteur optique au boitier avec les vis appropriees.</li></ul><br/>INSTALLER LE LECTEUR DE DISQUETTES<ul><li>Deplacez le lecteur de disquettes vers le boitier.</li><li>Alignez-le avec la baie 3.5 pouces.</li><li>Inserez le lecteur dans la baie.</li><li>Fixez-le au boitier a l'aide des vis adequates.</li></ul><br/><br/></text2>
+</accordian>
+
+<accordian id="  CABLES INTERNES" file="mcINTERNALCABLES">
+	<text><br/>Raccordez tous les cables internes aux composants correspondants. Respectez l'orientation de la broche 1 lors des branchements.<br/><br/>Cables a connecter :<br/><br/><li>Alimentation ATX 20 broches</li><li>Alimentation auxiliaire 4 broches</li><li>Alimentation SATA</li><li>Alimentation Molex</li><li>Alimentation Berg</li><li>Alimentation ventilateur boitier</li><li>Donnees SATA</li><li>Donnees PATA (IDE)</li><li>Donnees lecteur disquettes</li></text>
+	<text2><br/>Brancher les cables internes :<br/><br/><li>Alignez le cable d'alimentation ATX 20 broches sur le connecteur de la carte mere et enfoncez-le fermement.</li><br/><li>Alignez le connecteur auxiliaire 4 broches et inserez-le sur la carte mere.</li><br/><li>Branchez le connecteur d'alimentation SATA sur le disque dur.</li><br/><li>Branchez le cable d'alimentation Molex sur le lecteur optique.</li><br/><li>Branchez le cable Berg sur le lecteur de disquettes.</li><br/><li>Raccordez le ventilateur de boitier 3 broches sur la carte mere.</li><br/><li>Branchez le cable SATA sur la carte mere et l'autre bout sur le disque dur.</li><br/><li>Branchez la nappe PATA sur la carte mere et l'autre bout sur le lecteur optique.</li><br/><li>Branchez la nappe de disquette sur la carte mere et sur le lecteur de disquettes.</li></text2>
+</accordian>
+
+<accordian id="  CABLES EXTERNES" file="mcEXTERNALCABLES">
+	<text><br/>Pour finaliser l'assemblage, replacez les panneaux lateraux du boitier et vissez-les. Vous pouvez maintenant brancher les peripheriques externes a l'arriere de l'ordinateur.<br/><br/>Peripheriques a brancher :<br/><br/><li>Ecran (Moniteur)</li><li>Clavier</li><li>Souris</li><li>USB</li><li>Ethernet</li><li>Port Parallele</li><li>Cordon secteur</li></text>
+	<text2><br/>Avant de brancher les cables externes, remettez les panneaux lateraux en place et vissez-les.<br/><br/>Remarque : Branchez le cordon d'alimentation secteur en dernier.<br/><br/><li>Alignez et vissez le cable video sur le port de la carte graphique.</li><br/><li>Branchez le cable du clavier sur le port PS/2 violet.</li><br/><li>Branchez le cable de la souris sur le port PS/2 vert.</li><br/><li>Branchez le cable USB sur un port USB libre.</li><br/><li>Branchez le cable reseau Ethernet dans le connecteur RJ-45.</li><br/><li>Branchez le cordon d'alimentation secteur sur le bloc d'alimentation.</li><br/></text2>
+</accordian>
+
+<!--======================================= Devices ======================================= -->
+<thumb id="iPowerSupply" accessLevel="0">
+	<title></title>
+	<title2>Alimentation</title2>
+	<smallImg>powerSupply.png</smallImg>
+	<largeImg>powerSupply.png</largeImg>
+	<explore>explorePowerSupply.swf</explore>
+</thumb>
+<thumb id="iPowerSupplyScrews" accessLevel="1" linkTo="iPowerSupply">
+	<title>Vis</title>
+	<title2>Alimentation</title2>
+	<smallImg>drivescrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iRAM1" accessLevel="0">
+	<title></title>
+	<title2>RAM 1</title2>
+	<smallImg>ram.png</smallImg>
+	<largeImg>ram.png</largeImg>
+	<explore>exploreRam.swf</explore>
+</thumb>
+<thumb id="iRAM2" accessLevel="0">
+	<title></title>
+	<title2>RAM 2</title2>
+	<smallImg>ram.png</smallImg>
+	<largeImg>ram.png</largeImg>
+	<explore>exploreRam.swf</explore>
+</thumb>
+<thumb id="iCPU" accessLevel="0">
+	<title></title>
+	<title2>Processeur CPU</title2>
+	<smallImg>cpu.png</smallImg>
+	<largeImg>cpu.png</largeImg>
+	<explore>exploreCPU.swf</explore>
+</thumb>
+<thumb id="iThermalGlue" accessLevel="1" linkTo="iCPU">
+	<title>Pate</title>
+	<title2>Thermique</title2>
+	<smallImg>thermalGlue.png</smallImg>
+	<largeImg>thermalGlue.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHeatsink" accessLevel="2" linkTo="iThermalGlue">
+	<title>Dissipateur</title>
+	<title2>Ventirad</title2>
+	<smallImg>heatsink.png</smallImg>
+	<largeImg>heatsink.png</largeImg>
+	<explore>exploreHeatSink.swf</explore>
+</thumb>
+<thumb id="iMoboScrews" accessLevel="0">
+	<title>Vis Carte</title>
+	<title2>Mere</title2>
+	<smallImg>MBscrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iMobo" accessLevel="0">
+	<title>Carte</title>
+	<title2>Mere</title2>
+	<smallImg>motherboard.png</smallImg>
+	<largeImg>motherboard.png</largeImg>
+	<explore>exploreMotherboard.swf</explore>
+</thumb>
+<thumb id="iNic" accessLevel="0">
+	<title>Carte</title>
+	<title2>Reseau (NIC)</title2>
+	<smallImg>nicCard.png</smallImg>
+	<largeImg>nicCard.png</largeImg>
+	<explore>exploreNicCard.swf</explore>
+</thumb>
+<thumb id="iNicScrews" accessLevel="1" linkTo="iNic">
+	<title>Vis Carte</title>
+	<title2>Reseau</title2>
+	<smallImg>cardscrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iWireless" accessLevel="0">
+	<title>Carte Wi-Fi</title>
+	<title2>Sans Fil</title2>
+	<smallImg>wirelessCard.png</smallImg>
+	<largeImg>wirelessCard.png</largeImg>
+	<explore>exploreWirelessCard.swf</explore>
+</thumb>
+<thumb id="iWirelessScrews" accessLevel="1" linkTo="iWireless">
+	<title>Vis Carte</title>
+	<title2>Wi-Fi</title2>
+	<smallImg>cardscrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iVideoCard" accessLevel="0">
+	<title>Carte</title>
+	<title2>Graphique</title2>
+	<smallImg>videoCard.png</smallImg>
+	<largeImg>videoCard.png</largeImg>
+	<explore>exploreVideoCard.swf</explore>
+</thumb>
+<thumb id="iVideoScrews" accessLevel="1" linkTo="iVideoCard">
+	<title>Vis Carte</title>
+	<title2>Graphique</title2>
+	<smallImg>cardscrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHD" accessLevel="0">
+	<title>Disque Dur</title>
+	<title2>(HDD)</title2>
+	<smallImg>hardDrive.png</smallImg>
+	<largeImg>hardDrive.png</largeImg>
+	<explore>exploreHarddrive.swf</explore>
+</thumb>
+<thumb id="iHDScrews" accessLevel="1" linkTo="iHD">
+	<title>Vis Disque</title>
+	<title2>Dur</title2>
+	<smallImg>drivescrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iDvdDrive" accessLevel="0">
+	<title>Lecteur</title>
+	<title2>Optique</title2>
+	<smallImg>dvdDrive.png</smallImg>
+	<largeImg>dvdDrive.png</largeImg>
+	<explore>exploreDVD.swf</explore>
+</thumb>
+<thumb id="iDvdScrews" accessLevel="1" linkTo="iDvdDrive">
+	<title>Vis Lecteur</title>
+	<title2>Optique</title2>
+	<smallImg>drivescrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iFloppyDrive" accessLevel="0">
+	<title>Lecteur</title>
+	<title2>Disquettes</title2>
+	<smallImg>floppyDrive.png</smallImg>
+	<largeImg>floppyDrive.png</largeImg>
+	<explore>exploreFloppy.swf</explore>
+</thumb>
+<thumb id="iFloppyScrews" accessLevel="1" linkTo="iFloppyDrive">
+	<title>Vis</title>
+	<title2>Disquettes</title2>
+	<smallImg>Drivescrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iPata1" accessLevel="0">
+	<title>Cable</title>
+	<title2>PATA (IDE)</title2>
+	<smallImg>pata1.png</smallImg>
+	<largeImg>pata1.png</largeImg>
+	<explore>exploreParallelDVD.swf</explore>
+</thumb>
+<thumb id="iPata2" accessLevel="0">
+	<title>Cable</title>
+	<title2>Disquette</title2>
+	<smallImg>pata2.png</smallImg>
+	<largeImg>pata2.png</largeImg>
+	<explore>exploreParallelFloppy.swf</explore>
+</thumb>
+<thumb id="iSata" accessLevel="0">
+	<title>Cable</title>
+	<title2>SATA</title2>
+	<smallImg>sata.png</smallImg>
+	<largeImg>sata.png</largeImg>
+	<explore>exploreSata.swf</explore>
+</thumb>
+<thumb id="iCasePanels" accessLevel="0">
+	<title></title>
+	<title2>Panneaux</title2>
+	<smallImg>panels.png</smallImg>
+	<largeImg>panels.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iPanelScrews" accessLevel="1" linkTo="iCasePanels">
+	<title>Vis</title>
+	<title2>Panneaux</title2>
+	<smallImg>casescrews.png</smallImg>
+	<largeImg>cardscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iMonitor" accessLevel="0">
+	<title>Cable</title>
+	<title2>Ecran</title2>
+	<smallImg>perimonitor.png</smallImg>
+	<largeImg>perimonitor.png</largeImg>
+	<explore>explorePeriMonitor.swf</explore>
+</thumb>
+<thumb id="iKeyboard" accessLevel="0">
+	<title></title>
+	<title2>Clavier</title2>
+	<smallImg>perikeyboard.png</smallImg>
+	<largeImg>perikeyboard.png</largeImg>
+	<explore>explorePeriKeyboard.swf</explore>
+</thumb>
+<thumb id="iMouse" accessLevel="0">
+	<title></title>
+	<title2>Souris</title2>
+	<smallImg>perimouse.png</smallImg>
+	<largeImg>perimouse.png</largeImg>
+	<explore>explorePeriMouse.swf</explore>
+</thumb>
+<thumb id="iuSB" accessLevel="0">
+	<title></title>
+	<title2>USB</title2>
+	<smallImg>periusb.png</smallImg>
+	<largeImg>periusb.png</largeImg>
+	<explore>explorePeriUSB.swf</explore>
+</thumb>
+<thumb id="iEthernet" accessLevel="0">
+	<title></title>
+	<title2>Ethernet</title2>
+	<smallImg>periethernet.png</smallImg>
+	<largeImg>periethernet.png</largeImg>
+	<explore>explorePeriEthernet.swf</explore>
+</thumb>
+<thumb id="iAntenna" accessLevel="0">
+	<title>Antenne</title>
+	<title2>Wi-Fi</title2>
+	<smallImg>wirelessAntenna.png</smallImg>
+	<largeImg>wirelessAntenna.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iPowerCord" accessLevel="0">
+	<title>Cordon</title>
+	<title2>Alimentation</title2>
+	<smallImg>peripheralPower.png</smallImg>
+	<largeImg>peripheralPower.png</largeImg>
+	<explore>explorePeriPOWER.swf</explore>
+</thumb>
+
+<!--======================================= Lessons ======================================= -->
+<lesson layer="1" file="PowerSupply.swf">
+	<modelName id="iPowerSupply" />
+	<modelName id="iPowerSupplyScrews" />
+</lesson>
+<lesson layer="2" file="Motherboard.swf">
+	<modelName id="iThermalGlue" />
+	<modelName id="iMoboScrews" />
+	<modelName id="iCPU" />
+	<modelName id="iHeatsink" />
+	<modelName id="iRAM1" />
+	<modelName id="iRAM2" />
+</lesson>
+<lesson layer="3" file="ExpansionCards.swf">
+	<modelName id="iWireless" />
+	<modelName id="iNic" />
+	<modelName id="iVideoCard" />
+	<modelName id="iVideoScrews" />
+	<modelName id="iWirelessScrews" />
+	<modelName id="iNicScrews" />
+</lesson>
+<lesson layer="4" file="InternalDrive.swf">
+	<modelName id="iHDScrews" />
+	<modelName id="iHD" />
+</lesson>
+<lesson layer="5" file="ExternalDrives.swf">
+	<modelName id="iDvdScrews" />
+	<modelName id="iFloppyScrews" />
+	<modelName id="iDvdDrive" />
+	<modelName id="iFloppyDrive" />
+</lesson>
+<lesson layer="6" file="InternalCables.swf">
+	<modelName id="iSata" />
+	<modelName id="iPata1" />
+	<modelName id="iPata2" />
+</lesson>
+<lesson layer="7" file="ExternalCables.swf">
+	<modelName id="iCasePanels" />
+	<modelName id="iPanelScrews" />
+	<modelName id="iAntenna" />
+	<modelName id="iMonitor" />
+	<modelName id="iuSB" />
+	<modelName id="iPowerCord" />
+	<modelName id="iParallel" />
+	<modelName id="iMouse" />
+	<modelName id="iKeyboard" />
+	<modelName id="iEthernet" />
+	<modelName id="iAudio" />
+</lesson>
+</essentials>

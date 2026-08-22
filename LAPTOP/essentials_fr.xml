@@ -1,0 +1,187 @@
+<essentials>
+<!--=======================================Intro Text======================================= -->
+<instructions>
+<title>BIENVENUE AU COURS VIRTUEL PC PORTABLE</title>
+<text><br/>Notre simulateur virtuel vous permet d'apprendre les etapes cles pour demonter et assembler un ordinateur portable, explorer ses composants et tester vos competences. Si c'est votre premiere fois, prenez un moment pour decouvrir l'interface. Ce tutoriel reste disponible a tout moment via le bouton Aide en haut a droite.</text>
+</instructions>
+
+<!--======================================= Accordian Menu ======================================= -->
+<accordian id=" COUCHE INFERIEURE" file="mcBOTTOMLAYER">
+	<text><br/>La couche inferieure regroupe les composants accessibles sous la base du PC portable. Vous allez manipuler la batterie, la barrette de memoire RAM et le disque dur (HDD).<br/><br/>Composants de la couche inferieure :<ul><li>Batterie</li><li>Memoire RAM</li><li>Disque dur (HDD)</li></ul></text>
+	<text2><br/>RETIRER ET INSTALLER LA BATTERIE<ul><li>Deverrouillez les loquets de la batterie.</li><li>Retirez la batterie de l'ordinateur portable.</li><li>Alignez et inserez la nouvelle batterie jusqu'a son enclenchement.</li></ul><br/>RETIRER ET INSTALLER LA RAM<ul><li>Devissez la trappe d'acces a la memoire RAM et retirez-la.</li><li>Ecartez delicatement les loquets de maintien lateraux.</li><li>Retirez le module de memoire RAM.</li><li>Inserez le nouveau module RAM et appuyez jusqu'au clic des loquets.</li><li>Replacez la trappe et resserrez la vis.</li></ul><br/>RETIRER ET INSTALLER LE DISQUE DUR<ul><li>Devissez la trappe du disque dur et faites glisser le lecteur.</li><li>Devissez le support metallique du disque dur et retirez-le.</li><li>Fixez le support sur le disque de remplacement avec les vis.</li><li>Glissez le disque dur dans sa baie et resserrez la vis de fermeture.</li></ul><br/><br/></text2>
+	<text3>Vous avez termine l'installation des composants de la couche inferieure.</text3>
+</accordian>
+
+<accordian id=" COUCHE SUPERIEURE" file="mcTOPLAYER">
+	<text><br/>La couche superieure et laterale permet d'acceder au lecteur optique (CD/DVD) et au connecteur d'extension PC Card.<br/><br/>Composants a installer :<ul><li>Lecteur optique</li><li>Carte PC Card</li></ul></text>
+	<text2><br/>INSTALLER LE LECTEUR OPTIQUE<ul><li>Deverrouillez le loquet d'ejection du lecteur optique.</li><li>Tirez sur le lecteur optique pour le sortir du portable.</li><li>Inserez le lecteur optique dans sa baie jusqu'a la butee.</li><li>Verrouillez le loquet de securite.</li></ul><br/>INSTALLER LA CARTE PC CARD<ul><li>Appuyez sur le bouton d'ejection PC Card pour deverrouiller.</li><li>Appuyez une seconde fois pour ejecter la carte.</li><li>Retirez la carte PC Card.</li><li>Alignez et inserez la carte PC Card dans son slot jusqu'au fond.</li></ul><br/><br/></text2>
+	<text3>Vous avez termine l'installation du lecteur optique et de la carte PC Card.</text3>
+</accordian>
+
+<accordian id=" STATION D'ACCUEIL" file="mcDOCKINGSTATION">
+	<text><br/>La station d'accueil (Docking Station) permet de brancher rapidement votre ordinateur portable a tous vos peripheriques de bureau (ecrans, claviers, souris, reseau) tout en chargeant la batterie.<br/><br/>Sur la station d'accueil :<ul><li>Ordinateur Portable</li></ul></text>
+	<text2><br/>FIXER L'ORDINATEUR PORTABLE<ul><li>Prenez le PC portable depuis le plan de travail.</li><li>Alignez-le et enclenchez-le fermement sur les connecteurs de la station d'accueil.</li></ul><br/><br/></text2>
+	<text3>Vous avez connecte l'ordinateur portable a la station d'accueil avec succes.</text3>
+</accordian>
+
+<accordian id=" CABLES EXTERNES" file="mcDOCKINGCABLES">
+	<text><br/>Les cables externes relient la station d'accueil au moniteur, clavier, souris, peripheriques USB, reseau Ethernet et alimentation secteur.<br/><br/>Cables a connecter :<ul><li>Cable ecran (Moniteur)</li><li>Cable clavier</li><li>Cable souris</li><li>Cable USB</li><li>Cable reseau Ethernet</li><li>Cable d'alimentation secteur</li></ul></text>
+	<text2><br/>CABLE ECRAN (MONITEUR)<ul><li>Branchez le cable video sur le port DVI de la station d'accueil.</li><li>Vissez les vis de maintien du connecteur.</li></ul><br/>CABLE CLAVIER<ul><li>Branchez le connecteur du clavier sur le port PS/2 correspondant.</li></ul><br/>CABLE SOURIS<ul><li>Branchez le connecteur de la souris sur le port PS/2.</li></ul><br/>CABLE USB<ul><li>Branchez le cable USB sur le port USB de la station.</li></ul><br/>CABLE RESEAU ETHERNET<ul><li>Branchez le cable RJ-45 sur le port Ethernet de la station.</li></ul><br/>CABLE D'ALIMENTATION<ul><li>Branchez le cable d'alimentation secteur sur la station d'accueil.</li></ul><br/><br/></text2>
+	<text3>Vous avez termine la connexion de tous les cables externes a la station d'accueil.</text3>
+</accordian>
+
+<!--======================================= Devices ======================================= -->
+<thumb id="iBattery" accessLevel="0">
+	<title></title>
+	<title2>Batterie</title2>
+	<smallImg>battery.png</smallImg>
+	<largeImg>battery.png</largeImg>
+	<explore>explore_battery.swf</explore>
+</thumb>
+<thumb id="iRAM" accessLevel="0">
+	<title></title>
+	<title2>RAM</title2>
+	<smallImg>ram.png</smallImg>
+	<largeImg>ram.png</largeImg>
+	<explore>explore_ram.swf</explore>
+</thumb>
+<thumb id="iRAMCover" accessLevel="0">
+	<title>Trappe</title>
+	<title2>de RAM</title2>
+	<smallImg>ramaccesspanel.png</smallImg>
+	<largeImg>ramaccesspanel.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iRAMCoverScrew" accessLevel="0">
+	<title>Vis trappe</title>
+	<title2>RAM</title2>
+	<smallImg>ramaccesspanelsc.png</smallImg>
+	<largeImg>ramaccesspanelsc.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDriveScrew" accessLevel="0">
+	<title>Vis trappe</title>
+	<title2>Disque Dur</title2>
+	<smallImg>hddpanelscrew.png</smallImg>
+	<largeImg>hddpanelscrew.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDrive" accessLevel="0">
+	<title>Disque Dur</title>
+	<title2>(HDD)</title2>
+	<smallImg>harddiskdrive.png</smallImg>
+	<largeImg>harddiskdrive.png</largeImg>
+	<explore>explore_harddiskdrive.swf</explore>
+</thumb>
+<thumb id="iHardDriveSledScrews" accessLevel="0">
+	<title>Vis Support</title>
+	<title2>Disque Dur</title2>
+	<smallImg>hddbracketscrews.png</smallImg>
+	<largeImg>hddbracketscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDriveSledPanel" accessLevel="0">
+	<title>Trappe</title>
+	<title2>Disque Dur</title2>
+	<smallImg>hddaccesspanel.png</smallImg>
+	<largeImg>hddaccesspanel.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iOpticalDrive" accessLevel="0">
+	<title></title>
+	<title2>Lecteur Optique</title2>
+	<smallImg>opticaldrive.png</smallImg>
+	<largeImg>opticaldrive.png</largeImg>
+	<explore>explore_opticaldrive.swf</explore>
+</thumb>
+<thumb id="iPCCard" accessLevel="0">
+	<title></title>
+	<title2>Carte PC Card</title2>
+	<smallImg>pccard.png</smallImg>
+	<largeImg>pccard.png</largeImg>
+	<explore>explore_pccard.swf</explore>
+</thumb>
+<thumb id="iLaptop" accessLevel="0">
+	<title></title>
+	<title2>PC Portable</title2>
+	<smallImg>laptop.png</smallImg>
+	<largeImg>laptop.png</largeImg>
+	<explore>explore_laptop.swf</explore>
+</thumb>
+<thumb id="iDockingStation" accessLevel="0">
+	<title>Station</title>
+	<title2>d'Accueil</title2>
+	<smallImg>dockingstation.png</smallImg>
+	<largeImg>dockingstation.png</largeImg>
+	<explore>explore_dockingstation.swf</explore>
+</thumb>
+<thumb id="iPowerCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Alimentation</title2>
+	<smallImg>powercable.png</smallImg>
+	<largeImg>powercable.png</largeImg>
+	<explore>explore_powercable.swf</explore>
+</thumb>
+<thumb id="iEthernetCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Ethernet</title2>
+	<smallImg>ethernetcable.png</smallImg>
+	<largeImg>ethernetcable.png</largeImg>
+	<explore>explore_ethernetcable.swf</explore>
+</thumb>
+<thumb id="iMonitorCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Ecran</title2>
+	<smallImg>monitorcable.png</smallImg>
+	<largeImg>monitorcable.png</largeImg>
+	<explore>explore_monitorcable.swf</explore>
+</thumb>
+<thumb id="iUSBCable" accessLevel="0">
+	<title></title>
+	<title2>Cable USB</title2>
+	<smallImg>usbcable.png</smallImg>
+	<largeImg>usbcable.png</largeImg>
+	<explore>explore_usbcable.swf</explore>
+</thumb>
+<thumb id="iKeyboardCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Clavier</title2>
+	<smallImg>keyboardcable.png</smallImg>
+	<largeImg>keyboardcable.png</largeImg>
+	<explore>explore_keyboardcable.swf</explore>
+</thumb>
+<thumb id="iMouseCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Souris</title2>
+	<smallImg>mousecable.png</smallImg>
+	<largeImg>mousecable.png</largeImg>
+	<explore>explore_mousecable.swf</explore>
+</thumb>
+
+<!--======================================= Lessons ======================================= -->
+<lesson layer="1" file="BottomLayer.swf">
+	<modelName id="iBattery" />
+	<modelName id="iRAM" />
+	<modelName id="iRAMCover" />
+	<modelName id="iRAMCoverScrew" />
+	<modelName id="iHardDrive" />
+	<modelName id="iHardDriveSledPanel" />
+	<modelName id="iHardDriveSledScrews" />
+	<modelName id="iHardDriveScrew" />
+</lesson>
+<lesson layer="2" file="TopLayer.swf">
+	<modelName id="iPCCard" />
+	<modelName id="iOpticalDrive" />
+</lesson>
+<lesson layer="3" file="DockingStation.swf">
+	<modelName id="iLaptop" />
+</lesson>
+<lesson layer="4" file="DockCables.swf">
+	<modelName id="iPowerCable" />
+	<modelName id="iEthernetCable" />
+	<modelName id="iMonitorCable" />
+	<modelName id="iUSBCable" />
+	<modelName id="iKeyboardCable" />
+	<modelName id="iMouseCable" />
+</lesson>
+</essentials>

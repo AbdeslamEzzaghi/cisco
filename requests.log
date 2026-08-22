@@ -1,0 +1,264 @@
+
+[REQUEST] /
+[REQUEST] /
+[REQUEST] /ruffle-local/ruffle.js
+[REQUEST] /ruffle-local/core.ruffle.6870d319eca3920ac1d9.js
+[REQUEST] /ruffle-local/feca7480b72231b1c586.wasm
+[REQUEST] /
+[REQUEST] /ruffle-local/ruffle.js
+[REQUEST] /ruffle-local/core.ruffle.6870d319eca3920ac1d9.js
+[REQUEST] /ruffle-local/feca7480b72231b1c586.wasm
+[REQUEST] /PC/RootMovie.swf?lesson=1&mode=0
+[REQUEST] /PC/essentials.xml
+[REQUEST] /PC/models/PowerSupply.swf
+[REQUEST] /PC/media/images/perikeyboard.png
+[DEBUG] Resolving /app/applet/PC/media/images/perikeyboard.png -> /app/applet/PC/media/images/periKeyboard.png
+[REDIRECT/REWRITE] /PC/media/images/perikeyboard.png -> /PC/media/images/periKeyboard.png
+[REQUEST] /PC/media/thumbs/perikeyboard.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/perikeyboard.png -> /app/applet/PC/media/thumbs/periKeyboard.png
+[REDIRECT/REWRITE] /PC/media/thumbs/perikeyboard.png -> /PC/media/thumbs/periKeyboard.png
+[REQUEST] /PC/media/thumbs/panels.png
+[REQUEST] /PC/media/images/perimonitor.png
+[DEBUG] Resolving /app/applet/PC/media/images/perimonitor.png -> /app/applet/PC/media/images/periMonitor.png
+[REDIRECT/REWRITE] /PC/media/images/perimonitor.png -> /PC/media/images/periMonitor.png
+[REQUEST] /PC/media/thumbs/casescrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/casescrews.png -> /app/applet/PC/media/thumbs/caseScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/casescrews.png -> /PC/media/thumbs/caseScrews.png
+[REQUEST] /PC/media/images/perimouse.png
+[DEBUG] Resolving /app/applet/PC/media/images/perimouse.png -> /app/applet/PC/media/images/periMouse.png
+[REDIRECT/REWRITE] /PC/media/images/perimouse.png -> /PC/media/images/periMouse.png
+[REQUEST] /PC/media/images/dvdDrive.png
+[REQUEST] /PC/media/thumbs/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/cardscrews.png -> /app/applet/PC/media/thumbs/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/cardscrews.png -> /PC/media/thumbs/cardScrews.png
+[REQUEST] /PC/media/images/videoCard.png
+[REQUEST] /PC/media/images/sata.png
+[REQUEST] /PC/media/images/pata1.png
+[REQUEST] /PC/media/thumbs/dvdDrive.png
+[REQUEST] /PC/media/thumbs/pata2.png
+[REQUEST] /PC/media/thumbs/nicCard.png
+[REQUEST] /PC/media/thumbs/hardDrive.png
+[REQUEST] /PC/media/thumbs/heatsink.png
+[REQUEST] /PC/media/images/motherboard.png
+[REQUEST] /PC/media/images/hardDrive.png
+[REQUEST] /PC/media/thumbs/periusb.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/periusb.png -> /app/applet/PC/media/thumbs/periUSB.png
+[REDIRECT/REWRITE] /PC/media/thumbs/periusb.png -> /PC/media/thumbs/periUSB.png
+[REQUEST] /PC/media/thumbs/perimouse.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/perimouse.png -> /app/applet/PC/media/thumbs/periMouse.png
+[REDIRECT/REWRITE] /PC/media/thumbs/perimouse.png -> /PC/media/thumbs/periMouse.png
+[REQUEST] /PC/media/images/wirelessCard.png
+[REQUEST] /PC/media/thumbs/Drivescrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/Drivescrews.png -> /app/applet/PC/media/thumbs/driveScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/Drivescrews.png -> /PC/media/thumbs/driveScrews.png
+[REQUEST] /PC/media/thumbs/MBscrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/MBscrews.png -> /app/applet/PC/media/thumbs/mbscrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/MBscrews.png -> /PC/media/thumbs/mbscrews.png
+[REQUEST] /PC/media/thumbs/thermalGlue.png
+[REQUEST] /PC/media/images/ram.png
+[REQUEST] /PC/media/thumbs/ram.png
+[REQUEST] /PC/media/thumbs/wirelessCard.png
+[REQUEST] /PC/media/thumbs/perimonitor.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/perimonitor.png -> /app/applet/PC/media/thumbs/periMonitor.png
+[REDIRECT/REWRITE] /PC/media/thumbs/perimonitor.png -> /PC/media/thumbs/periMonitor.png
+[REQUEST] /PC/media/images/thermalGlue.png
+[REQUEST] /PC/media/images/floppyDrive.png
+[REQUEST] /PC/media/thumbs/videoCard.png
+[REQUEST] /PC/media/images/panels.png
+[REQUEST] /PC/media/thumbs/floppyDrive.png
+[REQUEST] /PC/media/thumbs/sata.png
+[REQUEST] /PC/media/thumbs/cpu.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/powerSupply.png
+[REQUEST] /PC/media/images/nicCard.png
+[REQUEST] /PC/media/images/pata2.png
+[REQUEST] /PC/media/thumbs/motherboard.png
+[REQUEST] /PC/media/thumbs/pata1.png
+[REQUEST] /PC/media/thumbs/drivescrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/drivescrews.png -> /app/applet/PC/media/thumbs/driveScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/drivescrews.png -> /PC/media/thumbs/driveScrews.png
+[REQUEST] /PC/media/thumbs/powerSupply.png
+[REQUEST] /PC/media/images/heatsink.png
+[REQUEST] /PC/media/images/cpu.png
+[REQUEST] /PC/media/images/periusb.png
+[DEBUG] Resolving /app/applet/PC/media/images/periusb.png -> /app/applet/PC/media/images/periUSB.png
+[REDIRECT/REWRITE] /PC/media/images/periusb.png -> /PC/media/images/periUSB.png
+[REQUEST] /PC/media/thumbs/periethernet.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/periethernet.png -> /app/applet/PC/media/thumbs/periEthernet.png
+[REDIRECT/REWRITE] /PC/media/thumbs/periethernet.png -> /PC/media/thumbs/periEthernet.png
+[REQUEST] /PC/media/images/periethernet.png
+[DEBUG] Resolving /app/applet/PC/media/images/periethernet.png -> /app/applet/PC/media/images/periEthernet.png
+[REDIRECT/REWRITE] /PC/media/images/periethernet.png -> /PC/media/images/periEthernet.png
+[REQUEST] /PC/media/thumbs/wirelessAntenna.png
+[REQUEST] /PC/media/images/peripheralPower.png
+[REQUEST] /PC/media/images/wirelessAntenna.png
+[REQUEST] /PC/media/thumbs/peripheralPower.png
+[REQUEST] /PC/media/thumbs/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/cardscrews.png -> /app/applet/PC/media/thumbs/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/cardscrews.png -> /PC/media/thumbs/cardScrews.png
+[REQUEST] /PC/media/images/ram.png
+[REQUEST] /PC/media/thumbs/ram.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/thumbs/drivescrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/drivescrews.png -> /app/applet/PC/media/thumbs/driveScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/drivescrews.png -> /PC/media/thumbs/driveScrews.png
+[REQUEST] /PC/media/thumbs/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/cardscrews.png -> /app/applet/PC/media/thumbs/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/cardscrews.png -> /PC/media/thumbs/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/thumbs/drivescrews.png
+[DEBUG] Resolving /app/applet/PC/media/thumbs/drivescrews.png -> /app/applet/PC/media/thumbs/driveScrews.png
+[REDIRECT/REWRITE] /PC/media/thumbs/drivescrews.png -> /PC/media/thumbs/driveScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /PC/media/images/cardscrews.png
+[DEBUG] Resolving /app/applet/PC/media/images/cardscrews.png -> /app/applet/PC/media/images/cardScrews.png
+[REDIRECT/REWRITE] /PC/media/images/cardscrews.png -> /PC/media/images/cardScrews.png
+[REQUEST] /
+[REQUEST] /PC/models/Motherboard.swf
+[REQUEST] /PC/models/ExpansionCards.swf
+[REQUEST] /PC/models/Motherboard.swf
+[REQUEST] /LAPTOP/RootMovie.swf?lesson=1&mode=0
+[REQUEST] /LAPTOP/essentials.xml
+[REQUEST] /LAPTOP/models/undefined
+[DEBUG] Resolving /app/applet/LAPTOP/models/undefined -> null
+[REQUEST] /LAPTOP/media/thumbs/ram.png
+[REQUEST] /LAPTOP/media/thumbs/battery.png
+[REQUEST] /LAPTOP/media/images/ram.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/images/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/images/battery.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/thumbs/harddiskdrive.png
+[REQUEST] /LAPTOP/media/images/harddiskdrive.png
+[REQUEST] /LAPTOP/media/thumbs/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/images/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/images/opticaldrive.png
+[REQUEST] /LAPTOP/media/images/ethernetcable.png
+[REQUEST] /LAPTOP/media/images/dockingstation.png
+[REQUEST] /LAPTOP/media/images/powercable.png
+[REQUEST] /LAPTOP/media/thumbs/opticaldrive.png
+[REQUEST] /LAPTOP/media/thumbs/pccard.png
+[REQUEST] /LAPTOP/media/images/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/images/pccard.png
+[REQUEST] /LAPTOP/media/thumbs/laptop.png
+[REQUEST] /LAPTOP/media/images/usbcable.png
+[REQUEST] /LAPTOP/media/thumbs/ethernetcable.png
+[REQUEST] /LAPTOP/media/thumbs/usbcable.png
+[REQUEST] /LAPTOP/media/images/monitorcable.png
+[REQUEST] /LAPTOP/media/thumbs/monitorcable.png
+[REQUEST] /LAPTOP/media/images/laptop.png
+[REQUEST] /LAPTOP/media/thumbs/powercable.png
+[REQUEST] /LAPTOP/media/thumbs/dockingstation.png
+[REQUEST] /LAPTOP/media/images/keyboardcable.png
+[REQUEST] /LAPTOP/media/thumbs/keyboardcable.png
+[REQUEST] /LAPTOP/media/thumbs/mousecable.png
+[REQUEST] /LAPTOP/media/images/mousecable.png
+[REQUEST] /
+[REQUEST] /LAPTOP/models/BottomLayer.swf
+[REQUEST] /LAPTOP/models/exploreMode.swf
+[REQUEST] /LAPTOP/media/thumbs/battery.png
+[REQUEST] /LAPTOP/media/thumbs/ram.png
+[REQUEST] /LAPTOP/media/images/battery.png
+[REQUEST] /LAPTOP/media/images/ram.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanel.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanel.png
+[REQUEST] /LAPTOP/media/images/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/thumbs/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/images/harddiskdrive.png
+[REQUEST] /LAPTOP/media/images/dockingstation.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/thumbs/harddiskdrive.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/images/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/thumbs/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/thumbs/ethernetcable.png
+[REQUEST] /LAPTOP/media/thumbs/keyboardcable.png
+[REQUEST] /ruffle-local/ruffle.js
+[REQUEST] /LAPTOP/media/images/pccard.png
+[REQUEST] /LAPTOP/media/images/opticaldrive.png
+[REQUEST] /LAPTOP/media/images/ethernetcable.png
+[REQUEST] /LAPTOP/media/thumbs/dockingstation.png
+[REQUEST] /LAPTOP/media/thumbs/usbcable.png
+[REQUEST] /LAPTOP/media/thumbs/opticaldrive.png
+[REQUEST] /LAPTOP/media/thumbs/pccard.png
+[REQUEST] /LAPTOP/media/images/powercable.png
+[REQUEST] /LAPTOP/media/images/usbcable.png
+[REQUEST] /LAPTOP/media/thumbs/mousecable.png
+[REQUEST] /LAPTOP/media/images/monitorcable.png
+[REQUEST] /LAPTOP/media/images/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/laptop.png
+[REQUEST] /LAPTOP/media/images/laptop.png
+[REQUEST] /LAPTOP/media/thumbs/powercable.png
+[REQUEST] /LAPTOP/media/images/keyboardcable.png
+[REQUEST] /LAPTOP/media/images/mousecable.png
+[REQUEST] /LAPTOP/media/thumbs/monitorcable.png
+[REQUEST] /ruffle-local/core.ruffle.6870d319eca3920ac1d9.js
+[REQUEST] /ruffle-local/feca7480b72231b1c586.wasm
+[REQUEST] /LAPTOP/RootMovie.swf?lesson=1&mode=0
+[REQUEST] /LAPTOP/essentials.xml
+[REQUEST] /LAPTOP/models/BottomLayer.swf
+[REQUEST] /LAPTOP/models/BottomLayer.swf
+[REQUEST] /LAPTOP/media/thumbs/battery.png
+[REQUEST] /LAPTOP/media/thumbs/ethernetcable.png
+[REQUEST] /LAPTOP/media/thumbs/usbcable.png
+[REQUEST] /LAPTOP/media/images/powercable.png
+[REQUEST] /LAPTOP/media/thumbs/powercable.png
+[REQUEST] /LAPTOP/media/images/ethernetcable.png
+[REQUEST] /LAPTOP/media/images/battery.png
+[REQUEST] /LAPTOP/media/images/dockingstation.png
+[REQUEST] /LAPTOP/media/images/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/pccard.png
+[REQUEST] /LAPTOP/media/thumbs/laptop.png
+[REQUEST] /LAPTOP/media/thumbs/opticaldrive.png
+[REQUEST] /LAPTOP/media/images/harddiskdrive.png
+[REQUEST] /LAPTOP/media/thumbs/hddaccesspanel.png
+[REQUEST] /LAPTOP/media/thumbs/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/thumbs/harddiskdrive.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/thumbs/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/images/laptop.png
+[REQUEST] /LAPTOP/media/thumbs/monitorcable.png
+[REQUEST] /LAPTOP/media/images/hddbracketscrews.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanelsc.png
+[REQUEST] /LAPTOP/media/images/ram.png
+[REQUEST] /LAPTOP/media/thumbs/keyboardcable.png
+[REQUEST] /LAPTOP/media/images/monitorcable.png
+[REQUEST] /LAPTOP/media/thumbs/ram.png
+[REQUEST] /LAPTOP/media/images/usbcable.png
+[REQUEST] /LAPTOP/media/images/hddpanelscrew.png
+[REQUEST] /LAPTOP/media/thumbs/ramaccesspanel.png
+[REQUEST] /LAPTOP/media/images/pccard.png
+[REQUEST] /LAPTOP/media/thumbs/mousecable.png
+[REQUEST] /LAPTOP/media/thumbs/dockingstation.png
+[REQUEST] /LAPTOP/media/images/opticaldrive.png
+[REQUEST] /LAPTOP/media/images/keyboardcable.png
+[REQUEST] /LAPTOP/media/images/mousecable.png
+[REQUEST] /LAPTOP/media/images/ramaccesspanel.png
+[REQUEST] /PC/essentials.xml?lang=en
+[REQUEST] /PC/essentials.xml?lang=fr
+[REQUEST] /PC/essentials.xml?lang=es

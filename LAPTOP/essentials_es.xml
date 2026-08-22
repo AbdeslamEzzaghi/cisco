@@ -1,0 +1,187 @@
+<essentials>
+<!--=======================================Intro Text======================================= -->
+<instructions>
+<title>BIENVENIDO AL CURSO VIRTUAL DE LAPTOP</title>
+<text><br/>Nuestro simulador virtual de Laptop le permite aprender los pasos esenciales para ensamblar una computadora portátil, explorar sus componentes y poner a prueba sus conocimientos. Si es su primera vez, tomese un momento para familiarizarse con las funciones. Este tutorial está siempre disponible pulsando Ayuda en la esquina superior derecha.</text>
+</instructions>
+
+<!--======================================= Accordian Menu ======================================= -->
+<accordian id=" CAPA INFERIOR" file="mcBOTTOMLAYER">
+	<text><br/>La capa inferior contiene los componentes accesibles desde la base de la laptop. Retirará y reemplazará la bateria, el modulo de memoria RAM y la unidad de disco duro (HDD).<br/><br/>En la capa inferior, trabajará con los siguientes componentes:<ul><li>Bateria</li><li>Memoria RAM</li><li>Disco Duro (HDD)</li></ul></text>
+	<text2><br/>INSTALAR BATERIA<ul><li>Desbloquee los seguros de la bateria.</li><li>Retire la bateria de la laptop.</li><li>Alinee la bateria e insertela en la bahia hasta que encaje en su sitio.</li></ul><br/>INSTALAR MEMORIA RAM<ul><li>Quite el tornillo del panel de acceso a la RAM y retire el panel.</li><li>Abra los seguros laterales de retencion.</li><li>Retire el modulo de memoria RAM.</li><li>Inserte la memoria RAM y presione hacia abajo hasta que los seguros hagan clic.</li><li>Coloque la tapa de la RAM y asegurela con su tornillo.</li></ul><br/>INSTALAR DISCO DURO<ul><li>Quite el tornillo del panel del HDD y deslice el disco fuera.</li><li>Retire los tornillos del soporte del disco duro y retire el soporte.</li><li>Fije el soporte al nuevo disco duro con sus tornillos.</li><li>Deslice el disco duro en la bahia y coloque el tornillo del panel.</li></ul><br/><br/></text2>
+	<text3>Ha completado la instalacion de los componentes de la Capa Inferior.</text3>
+</accordian>
+
+<accordian id=" CAPA SUPERIOR" file="mcTOPLAYER">
+	<text><br/>La capa superior y lateral le permite acceder a la unidad optica (CD/DVD) y a la ranura de expansion PC Card.<br/><br/>En esta capa, trabajará con:<ul><li>Unidad Optica</li><li>PC Card</li></ul></text>
+	<text2><br/>INSTALAR UNIDAD OPTICA<ul><li>Desbloquee la pestana de liberacion de la unidad optica.</li><li>Extraiga la unidad optica de la laptop.</li><li>Inserte la unidad optica en la bahia hasta que quede bien encajada.</li><li>Bloquee la pestana de liberacion.</li></ul><br/>INSTALAR PC CARD<ul><li>Presione el boton de expulsion de la PC Card para desbloquearla.</li><li>Vuelva a presionar el boton de expulsion para liberar la tarjeta.</li><li>Retire la tarjeta PC Card.</li><li>Alinee e inserte la PC Card en la ranura hasta que quede fija.</li></ul><br/><br/></text2>
+	<text3>Ha completado la instalacion de la unidad optica y la tarjeta PC Card.</text3>
+</accordian>
+
+<accordian id=" ESTACION DE ACOPLAMIENTO" file="mcDOCKINGSTATION">
+	<text><br/>La estacion de acoplamiento (Docking Station) le permite conectar rápidamente su laptop a perifericos de escritorio como monitores externos, teclados completos y mouse, mientras recarga la bateria.<br/><br/>En la estacion de acoplamiento, trabajará con:<ul><li>Laptop</li></ul></text>
+	<text2><br/>INSTALAR LAPTOP EN DOCKING STATION<ul><li>Tome la laptop del área de trabajo.</li><li>Alinee y fije la laptop en los conectores de la estacion de acoplamiento.</li></ul><br/><br/></text2>
+	<text3>Ha colocado con exito la laptop en la estacion de acoplamiento.</text3>
+</accordian>
+
+<accordian id=" CABLES EXTERNOS" file="mcDOCKINGCABLES">
+	<text><br/>Los cables externos conectan la estacion de acoplamiento al monitor, mouse, teclado, perifericos USB, red Ethernet y toma de corriente.<br/><br/>En esta seccion conectará:<ul><li>Cable de monitor</li><li>Cable de teclado</li><li>Cable de mouse</li><li>Cable USB</li><li>Cable Ethernet</li><li>Cable de alimentacion</li></ul></text>
+	<text2><br/>CABLE DE MONITOR<ul><li>Alinee y conecte el cable del monitor al puerto DVI del dock.</li><li>Apriete los tornillos de fijacion.</li></ul><br/>CABLE DE TECLADO<ul><li>Alinee y enchufe el cable del teclado al puerto PS/2.</li></ul><br/>CABLE DE MOUSE<ul><li>Alinee y enchufe el cable del mouse al puerto PS/2.</li></ul><br/>CABLE USB<ul><li>Alinee y conecte el cable USB en el puerto USB.</li></ul><br/>CABLE ETHERNET<ul><li>Conecte el cable de red Ethernet RJ-45 al puerto de red.</li></ul><br/>CABLE DE ALIMENTACION<ul><li>Conecte el cable de corriente a la estacion de acoplamiento.</li></ul><br/><br/></text2>
+	<text3>Ha completado la conexion de todos los cables externos a la estacion de acoplamiento.</text3>
+</accordian>
+
+<!--======================================= Devices ======================================= -->
+<thumb id="iBattery" accessLevel="0">
+	<title></title>
+	<title2>Bateria</title2>
+	<smallImg>battery.png</smallImg>
+	<largeImg>battery.png</largeImg>
+	<explore>explore_battery.swf</explore>
+</thumb>
+<thumb id="iRAM" accessLevel="0">
+	<title></title>
+	<title2>RAM</title2>
+	<smallImg>ram.png</smallImg>
+	<largeImg>ram.png</largeImg>
+	<explore>explore_ram.swf</explore>
+</thumb>
+<thumb id="iRAMCover" accessLevel="0">
+	<title>Panel de</title>
+	<title2>RAM</title2>
+	<smallImg>ramaccesspanel.png</smallImg>
+	<largeImg>ramaccesspanel.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iRAMCoverScrew" accessLevel="0">
+	<title>Tornillo panel</title>
+	<title2>de RAM</title2>
+	<smallImg>ramaccesspanelsc.png</smallImg>
+	<largeImg>ramaccesspanelsc.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDriveScrew" accessLevel="0">
+	<title>Tornillo panel</title>
+	<title2>HDD</title2>
+	<smallImg>hddpanelscrew.png</smallImg>
+	<largeImg>hddpanelscrew.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDrive" accessLevel="0">
+	<title>Disco Duro</title>
+	<title2>(HDD)</title2>
+	<smallImg>harddiskdrive.png</smallImg>
+	<largeImg>harddiskdrive.png</largeImg>
+	<explore>explore_harddiskdrive.swf</explore>
+</thumb>
+<thumb id="iHardDriveSledScrews" accessLevel="0">
+	<title>Tornillos Soporte</title>
+	<title2>HDD</title2>
+	<smallImg>hddbracketscrews.png</smallImg>
+	<largeImg>hddbracketscrews.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iHardDriveSledPanel" accessLevel="0">
+	<title>Panel de</title>
+	<title2>HDD</title2>
+	<smallImg>hddaccesspanel.png</smallImg>
+	<largeImg>hddaccesspanel.png</largeImg>
+	<explore></explore>
+</thumb>
+<thumb id="iOpticalDrive" accessLevel="0">
+	<title></title>
+	<title2>Unidad Optica</title2>
+	<smallImg>opticaldrive.png</smallImg>
+	<largeImg>opticaldrive.png</largeImg>
+	<explore>explore_opticaldrive.swf</explore>
+</thumb>
+<thumb id="iPCCard" accessLevel="0">
+	<title></title>
+	<title2>Tarjeta PC</title2>
+	<smallImg>pccard.png</smallImg>
+	<largeImg>pccard.png</largeImg>
+	<explore>explore_pccard.swf</explore>
+</thumb>
+<thumb id="iLaptop" accessLevel="0">
+	<title></title>
+	<title2>Laptop</title2>
+	<smallImg>laptop.png</smallImg>
+	<largeImg>laptop.png</largeImg>
+	<explore>explore_laptop.swf</explore>
+</thumb>
+<thumb id="iDockingStation" accessLevel="0">
+	<title>Estacion de</title>
+	<title2>Acoplamiento</title2>
+	<smallImg>dockingstation.png</smallImg>
+	<largeImg>dockingstation.png</largeImg>
+	<explore>explore_dockingstation.swf</explore>
+</thumb>
+<thumb id="iPowerCable" accessLevel="0">
+	<title></title>
+	<title2>Cable de poder</title2>
+	<smallImg>powercable.png</smallImg>
+	<largeImg>powercable.png</largeImg>
+	<explore>explore_powercable.swf</explore>
+</thumb>
+<thumb id="iEthernetCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Ethernet</title2>
+	<smallImg>ethernetcable.png</smallImg>
+	<largeImg>ethernetcable.png</largeImg>
+	<explore>explore_ethernetcable.swf</explore>
+</thumb>
+<thumb id="iMonitorCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Monitor</title2>
+	<smallImg>monitorcable.png</smallImg>
+	<largeImg>monitorcable.png</largeImg>
+	<explore>explore_monitorcable.swf</explore>
+</thumb>
+<thumb id="iUSBCable" accessLevel="0">
+	<title></title>
+	<title2>Cable USB</title2>
+	<smallImg>usbcable.png</smallImg>
+	<largeImg>usbcable.png</largeImg>
+	<explore>explore_usbcable.swf</explore>
+</thumb>
+<thumb id="iKeyboardCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Teclado</title2>
+	<smallImg>keyboardcable.png</smallImg>
+	<largeImg>keyboardcable.png</largeImg>
+	<explore>explore_keyboardcable.swf</explore>
+</thumb>
+<thumb id="iMouseCable" accessLevel="0">
+	<title>Cable</title>
+	<title2>Mouse</title2>
+	<smallImg>mousecable.png</smallImg>
+	<largeImg>mousecable.png</largeImg>
+	<explore>explore_mousecable.swf</explore>
+</thumb>
+
+<!--======================================= Lessons ======================================= -->
+<lesson layer="1" file="BottomLayer.swf">
+	<modelName id="iBattery" />
+	<modelName id="iRAM" />
+	<modelName id="iRAMCover" />
+	<modelName id="iRAMCoverScrew" />
+	<modelName id="iHardDrive" />
+	<modelName id="iHardDriveSledPanel" />
+	<modelName id="iHardDriveSledScrews" />
+	<modelName id="iHardDriveScrew" />
+</lesson>
+<lesson layer="2" file="TopLayer.swf">
+	<modelName id="iPCCard" />
+	<modelName id="iOpticalDrive" />
+</lesson>
+<lesson layer="3" file="DockingStation.swf">
+	<modelName id="iLaptop" />
+</lesson>
+<lesson layer="4" file="DockCables.swf">
+	<modelName id="iPowerCable" />
+	<modelName id="iEthernetCable" />
+	<modelName id="iMonitorCable" />
+	<modelName id="iUSBCable" />
+	<modelName id="iKeyboardCable" />
+	<modelName id="iMouseCable" />
+</lesson>
+</essentials>

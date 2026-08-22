@@ -1,0 +1,8 @@
+{
+  "name": "Simuladores de Ensamblaje 3D",
+  "description": "Interactive 3D PC and Laptop Assembly Simulator with multilingual support for English, French, and Spanish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cisco-simulator",
+  "version": "1.0.0",
+  "description": "Cisco IT Essentials Simulator",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'No build required for static site'",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@ruffle-rs/ruffle": "^0.5.0",
+    "express": "^4.19.2"
+  }
+}
